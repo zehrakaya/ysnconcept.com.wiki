@@ -1,5 +1,5 @@
 # Djarum Black fiyat karanfilli sigara satın al
-Danışmanlığını yaptığım bir başka site de:  [Djarum Black fiyat karanfilli sigara satın al](https://elitpuro.com/urun/djarum-black-karanfil-10lu-paket/) , Türkiye'deki en popüler karanfilli sigaralardan biridir. Tütün, karanfil ve diğer doğal aromalardan yapılır.
+Danışmanlığını yaptığım bir başka site de:  [Djarum Black fiyat karanfilli sigara satın al](https://elitpuro7.com/urun/djarum-black-karanfil-10lu-paket/) , Türkiye'deki en popüler karanfilli sigaralardan biridir. Tütün, karanfil ve diğer doğal aromalardan yapılır.
 Bir paket Djarum Black'in onlu paket fiyatı yaklaşık  700 tl civarındadır ve bu da piyasadaki diğer markalara kıyasla nispeten ucuzdur. İki çeşidi vardır: beyaz ve kırmızı. Beyaz varyant kırmızı varyanta göre daha fazla nikotin içeriğine sahiptir.
 Sigaranın ambalajı Marlboro sigaralarınınkine çok benzer, ancak beyaz veya kırmızı renkler yerine siyah bir renge sahiptir. Satın alabileceğiniz en iyi karanfil sigarası.
 
